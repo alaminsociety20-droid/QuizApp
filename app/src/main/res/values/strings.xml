@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">QuizApp</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="phone">Phone</string>
+    <string name="admin_login">Admin Login</string>
+    <string name="user_login">User Login</string>
+    <string name="submit">Submit</string>
+    <string name="add_question">Add Question</string>
+    <string name="question">Question</string>
+    <string name="option1">Option 1</string>
+    <string name="option2">Option 2</string>
+    <string name="option3">Option 3</string>
+    <string name="option4">Option 4</string>
+    <string name="correct_option">Correct Option (1-4)</string>
+    <string name="active">Active</string>
+    <string name="start_quiz">Start Quiz</string>
+    <string name="score">Score</string>
+</resources>
